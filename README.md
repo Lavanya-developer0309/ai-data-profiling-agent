@@ -36,6 +36,13 @@ flowchart LR
 Verified against issues planted in the synthetic test file: 16 bad gender codes, 10 duplicate members,
 5 missing + 3 invalid dates of birth, 8 first names with special characters, 3 last names with extra spaces — all exact.
 
+## Latest run (3 Dec 2026)
+Provider file profiled with the approved rules: 59 checks run in Snowflake, 6 failed. Results saved in
+`HC_MIGRATION_DB.PROFILING.PROFILE_CHECK_RESULT` with up to 5 distinct example values per failed check
+(none for missing values; SSN / tax id masked).
+
+![Failed profiling checks in Snowflake](docs/images/profiling_failed_checks.png)
+
 ## Run
 ```bash
 cp .env.example .env     # fill in your Snowflake account and key-pair path
